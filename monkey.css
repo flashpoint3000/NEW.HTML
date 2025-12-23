@@ -1,0 +1,18 @@
+h1{
+    text-align: center;
+    color:pink
+}
+img{
+    height: 150px;
+    width:150px;
+}
+*{
+    background-color: antiquewhite;
+    color: brown;
+}
+a{
+    color: blueviolet;
+}
+h3{
+    text-align: center;
+}

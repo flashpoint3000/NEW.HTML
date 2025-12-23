@@ -1,0 +1,12 @@
+
+img{
+    height: 150px;
+    width:150px;
+}
+*{
+    background-color: aquamarine;
+    color: brown;
+}
+h3[id="para"]{
+    text-align: center;
+}
